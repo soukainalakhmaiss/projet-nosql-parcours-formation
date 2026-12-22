@@ -1,0 +1,66 @@
+[
+  {
+    "_id": "F-PY01",
+    "titre": "Bases de Python",
+    "description": "Syntaxe, structures de données et algorithmique en Python.",
+    "duree_h": 20,
+    "cout": 150,
+    "niveau": 1,
+    "requiert": [],
+    "enseigne": [
+      { "competence": "C-PYTHON", "niveau": 2 }
+    ]
+  },
+  {
+    "_id": "F-SQL01",
+    "titre": "SQL et Bases de données relationnelles",
+    "description": "Requêtes SQL, jointures et modélisation.",
+    "duree_h": 15,
+    "cout": 120,
+    "niveau": 1,
+    "requiert": [],
+    "enseigne": [
+      { "competence": "C-SQL", "niveau": 2 }
+    ]
+  },
+  {
+    "_id": "F-STAT01",
+    "titre": "Statistiques pour la Data",
+    "description": "Probabilités, distributions et tests statistiques.",
+    "duree_h": 25,
+    "cout": 200,
+    "niveau": 1,
+    "requiert": [],
+    "enseigne": [
+      { "competence": "C-STATS", "niveau": 2 }
+    ]
+  },
+  {
+    "_id": "F-ML01",
+    "titre": "Introduction au Machine Learning",
+    "description": "Modèles supervisés et non supervisés avec scikit-learn.",
+    "duree_h": 30,
+    "cout": 300,
+    "niveau": 2,
+    "requiert": [
+      { "competence": "C-PYTHON", "niveau_min": 2 }
+    ],
+    "enseigne": [
+      { "competence": "C-ML", "niveau": 2 }
+    ]
+  },
+  {
+    "_id": "F-VIZ01",
+    "titre": "Data Visualisation et BI",
+    "description": "Création de tableaux de bord et storytelling de données.",
+    "duree_h": 18,
+    "cout": 180,
+    "niveau": 2,
+    "requiert": [
+      { "competence": "C-SQL", "niveau_min": 2 }
+    ],
+    "enseigne": [
+      { "competence": "C-DATAVIZ", "niveau": 2 }
+    ]
+  }
+]
