@@ -1,0 +1,602 @@
+[
+  {
+    "_id": "C-PYTHON",
+    "nom": "Python",
+    "domaine": "Data Science",
+    "description": "Maîtrise pratique de Python dans le domaine Data Science.",
+    "mots_cles": [
+      "python",
+      "data science"
+    ]
+  },
+  {
+    "_id": "C-SQL",
+    "nom": "SQL",
+    "domaine": "Bases de Données",
+    "description": "Maîtrise pratique de SQL dans le domaine Bases de Données.",
+    "mots_cles": [
+      "sql",
+      "bases de données"
+    ]
+  },
+  {
+    "_id": "C-STATS",
+    "nom": "Statistiques",
+    "domaine": "Data Science",
+    "description": "Maîtrise pratique de Statistiques dans le domaine Data Science.",
+    "mots_cles": [
+      "statistiques",
+      "data science"
+    ]
+  },
+  {
+    "_id": "C-ML",
+    "nom": "Machine Learning",
+    "domaine": "IA Avancée",
+    "description": "Maîtrise pratique de Machine Learning dans le domaine IA Avancée.",
+    "mots_cles": [
+      "machine learning",
+      "ia avancée"
+    ]
+  },
+  {
+    "_id": "C-DATAVIZ",
+    "nom": "Data Visualisation",
+    "domaine": "BI & Analytics",
+    "description": "Maîtrise pratique de Data Visualisation dans le domaine BI & Analytics.",
+    "mots_cles": [
+      "data visualisation",
+      "bi & analytics"
+    ]
+  },
+  {
+    "_id": "C-DL",
+    "nom": "Deep Learning",
+    "domaine": "IA Avancée",
+    "description": "Maîtrise pratique de Deep Learning dans le domaine IA Avancée.",
+    "mots_cles": [
+      "deep learning",
+      "ia avancée"
+    ]
+  },
+  {
+    "_id": "C-NLP",
+    "nom": "NLP",
+    "domaine": "IA Avancée",
+    "description": "Maîtrise pratique de NLP dans le domaine IA Avancée.",
+    "mots_cles": [
+      "nlp",
+      "ia avancée"
+    ]
+  },
+  {
+    "_id": "C-BIGDATA",
+    "nom": "Big Data",
+    "domaine": "Data Science",
+    "description": "Maîtrise pratique de Big Data dans le domaine Data Science.",
+    "mots_cles": [
+      "big data",
+      "data science"
+    ]
+  },
+  {
+    "_id": "C-CLOUD",
+    "nom": "Cloud",
+    "domaine": "Cloud & DevOps",
+    "description": "Maîtrise pratique de Cloud dans le domaine Cloud & DevOps.",
+    "mots_cles": [
+      "cloud",
+      "cloud & devops"
+    ]
+  },
+  {
+    "_id": "C-DOCKER",
+    "nom": "Docker",
+    "domaine": "Cloud & DevOps",
+    "description": "Maîtrise pratique de Docker dans le domaine Cloud & DevOps.",
+    "mots_cles": [
+      "docker",
+      "cloud & devops"
+    ]
+  },
+  {
+    "_id": "C-GIT",
+    "nom": "Git",
+    "domaine": "Développement",
+    "description": "Maîtrise pratique de Git dans le domaine Développement.",
+    "mots_cles": [
+      "git",
+      "développement"
+    ]
+  },
+  {
+    "_id": "C-LINUX",
+    "nom": "Linux",
+    "domaine": "Cloud & DevOps",
+    "description": "Maîtrise pratique de Linux dans le domaine Cloud & DevOps.",
+    "mots_cles": [
+      "linux",
+      "cloud & devops"
+    ]
+  },
+  {
+    "_id": "C-API",
+    "nom": "API REST",
+    "domaine": "Développement",
+    "description": "Maîtrise pratique de API REST dans le domaine Développement.",
+    "mots_cles": [
+      "api rest",
+      "développement"
+    ]
+  },
+  {
+    "_id": "C-REACT",
+    "nom": "React",
+    "domaine": "Développement",
+    "description": "Maîtrise pratique de React dans le domaine Développement.",
+    "mots_cles": [
+      "react",
+      "développement"
+    ]
+  },
+  {
+    "_id": "C-NOSQL",
+    "nom": "NoSQL",
+    "domaine": "Bases de Données",
+    "description": "Maîtrise pratique de NoSQL dans le domaine Bases de Données.",
+    "mots_cles": [
+      "nosql",
+      "bases de données"
+    ]
+  },
+  {
+    "_id": "C-EXCEL",
+    "nom": "Excel",
+    "domaine": "BI & Analytics",
+    "description": "Maîtrise pratique de Excel dans le domaine BI & Analytics.",
+    "mots_cles": [
+      "excel",
+      "bi & analytics"
+    ]
+  },
+  {
+    "_id": "C-POWERBI",
+    "nom": "Power BI",
+    "domaine": "BI & Analytics",
+    "description": "Maîtrise pratique de Power BI dans le domaine BI & Analytics.",
+    "mots_cles": [
+      "power bi",
+      "bi & analytics"
+    ]
+  },
+  {
+    "_id": "C-MATH",
+    "nom": "Mathématiques",
+    "domaine": "Data Science",
+    "description": "Maîtrise pratique de Mathématiques dans le domaine Data Science.",
+    "mots_cles": [
+      "mathématiques",
+      "data science"
+    ]
+  },
+  {
+    "_id": "C-ETL",
+    "nom": "ETL",
+    "domaine": "Bases de Données",
+    "description": "Maîtrise pratique de ETL dans le domaine Bases de Données.",
+    "mots_cles": [
+      "etl",
+      "bases de données"
+    ]
+  },
+  {
+    "_id": "C-MLOPS",
+    "nom": "MLOps",
+    "domaine": "Cloud & DevOps",
+    "description": "Maîtrise pratique de MLOps dans le domaine Cloud & DevOps.",
+    "mots_cles": [
+      "mlops",
+      "cloud & devops"
+    ]
+  },
+  {
+    "_id": "C-EXT21",
+    "nom": "Compétence BI & Analytics 21",
+    "domaine": "BI & Analytics",
+    "description": "Compétence spécialisée #21 rattachée au domaine BI & Analytics.",
+    "mots_cles": [
+      "bi & analytics",
+      "skill-21"
+    ]
+  },
+  {
+    "_id": "C-EXT22",
+    "nom": "Compétence Bases de Données 22",
+    "domaine": "Bases de Données",
+    "description": "Compétence spécialisée #22 rattachée au domaine Bases de Données.",
+    "mots_cles": [
+      "bases de données",
+      "skill-22"
+    ]
+  },
+  {
+    "_id": "C-EXT23",
+    "nom": "Compétence IA Avancée 23",
+    "domaine": "IA Avancée",
+    "description": "Compétence spécialisée #23 rattachée au domaine IA Avancée.",
+    "mots_cles": [
+      "ia avancée",
+      "skill-23"
+    ]
+  },
+  {
+    "_id": "C-EXT24",
+    "nom": "Compétence Data Science 24",
+    "domaine": "Data Science",
+    "description": "Compétence spécialisée #24 rattachée au domaine Data Science.",
+    "mots_cles": [
+      "data science",
+      "skill-24"
+    ]
+  },
+  {
+    "_id": "C-EXT25",
+    "nom": "Compétence Développement 25",
+    "domaine": "Développement",
+    "description": "Compétence spécialisée #25 rattachée au domaine Développement.",
+    "mots_cles": [
+      "développement",
+      "skill-25"
+    ]
+  },
+  {
+    "_id": "C-EXT26",
+    "nom": "Compétence Cloud & DevOps 26",
+    "domaine": "Cloud & DevOps",
+    "description": "Compétence spécialisée #26 rattachée au domaine Cloud & DevOps.",
+    "mots_cles": [
+      "cloud & devops",
+      "skill-26"
+    ]
+  },
+  {
+    "_id": "C-EXT27",
+    "nom": "Compétence BI & Analytics 27",
+    "domaine": "BI & Analytics",
+    "description": "Compétence spécialisée #27 rattachée au domaine BI & Analytics.",
+    "mots_cles": [
+      "bi & analytics",
+      "skill-27"
+    ]
+  },
+  {
+    "_id": "C-EXT28",
+    "nom": "Compétence Bases de Données 28",
+    "domaine": "Bases de Données",
+    "description": "Compétence spécialisée #28 rattachée au domaine Bases de Données.",
+    "mots_cles": [
+      "bases de données",
+      "skill-28"
+    ]
+  },
+  {
+    "_id": "C-EXT29",
+    "nom": "Compétence IA Avancée 29",
+    "domaine": "IA Avancée",
+    "description": "Compétence spécialisée #29 rattachée au domaine IA Avancée.",
+    "mots_cles": [
+      "ia avancée",
+      "skill-29"
+    ]
+  },
+  {
+    "_id": "C-EXT30",
+    "nom": "Compétence Data Science 30",
+    "domaine": "Data Science",
+    "description": "Compétence spécialisée #30 rattachée au domaine Data Science.",
+    "mots_cles": [
+      "data science",
+      "skill-30"
+    ]
+  },
+  {
+    "_id": "C-EXT31",
+    "nom": "Compétence Développement 31",
+    "domaine": "Développement",
+    "description": "Compétence spécialisée #31 rattachée au domaine Développement.",
+    "mots_cles": [
+      "développement",
+      "skill-31"
+    ]
+  },
+  {
+    "_id": "C-EXT32",
+    "nom": "Compétence Cloud & DevOps 32",
+    "domaine": "Cloud & DevOps",
+    "description": "Compétence spécialisée #32 rattachée au domaine Cloud & DevOps.",
+    "mots_cles": [
+      "cloud & devops",
+      "skill-32"
+    ]
+  },
+  {
+    "_id": "C-EXT33",
+    "nom": "Compétence BI & Analytics 33",
+    "domaine": "BI & Analytics",
+    "description": "Compétence spécialisée #33 rattachée au domaine BI & Analytics.",
+    "mots_cles": [
+      "bi & analytics",
+      "skill-33"
+    ]
+  },
+  {
+    "_id": "C-EXT34",
+    "nom": "Compétence Bases de Données 34",
+    "domaine": "Bases de Données",
+    "description": "Compétence spécialisée #34 rattachée au domaine Bases de Données.",
+    "mots_cles": [
+      "bases de données",
+      "skill-34"
+    ]
+  },
+  {
+    "_id": "C-EXT35",
+    "nom": "Compétence IA Avancée 35",
+    "domaine": "IA Avancée",
+    "description": "Compétence spécialisée #35 rattachée au domaine IA Avancée.",
+    "mots_cles": [
+      "ia avancée",
+      "skill-35"
+    ]
+  },
+  {
+    "_id": "C-EXT36",
+    "nom": "Compétence Data Science 36",
+    "domaine": "Data Science",
+    "description": "Compétence spécialisée #36 rattachée au domaine Data Science.",
+    "mots_cles": [
+      "data science",
+      "skill-36"
+    ]
+  },
+  {
+    "_id": "C-EXT37",
+    "nom": "Compétence Développement 37",
+    "domaine": "Développement",
+    "description": "Compétence spécialisée #37 rattachée au domaine Développement.",
+    "mots_cles": [
+      "développement",
+      "skill-37"
+    ]
+  },
+  {
+    "_id": "C-EXT38",
+    "nom": "Compétence Cloud & DevOps 38",
+    "domaine": "Cloud & DevOps",
+    "description": "Compétence spécialisée #38 rattachée au domaine Cloud & DevOps.",
+    "mots_cles": [
+      "cloud & devops",
+      "skill-38"
+    ]
+  },
+  {
+    "_id": "C-EXT39",
+    "nom": "Compétence BI & Analytics 39",
+    "domaine": "BI & Analytics",
+    "description": "Compétence spécialisée #39 rattachée au domaine BI & Analytics.",
+    "mots_cles": [
+      "bi & analytics",
+      "skill-39"
+    ]
+  },
+  {
+    "_id": "C-EXT40",
+    "nom": "Compétence Bases de Données 40",
+    "domaine": "Bases de Données",
+    "description": "Compétence spécialisée #40 rattachée au domaine Bases de Données.",
+    "mots_cles": [
+      "bases de données",
+      "skill-40"
+    ]
+  },
+  {
+    "_id": "C-EXT41",
+    "nom": "Compétence IA Avancée 41",
+    "domaine": "IA Avancée",
+    "description": "Compétence spécialisée #41 rattachée au domaine IA Avancée.",
+    "mots_cles": [
+      "ia avancée",
+      "skill-41"
+    ]
+  },
+  {
+    "_id": "C-EXT42",
+    "nom": "Compétence Data Science 42",
+    "domaine": "Data Science",
+    "description": "Compétence spécialisée #42 rattachée au domaine Data Science.",
+    "mots_cles": [
+      "data science",
+      "skill-42"
+    ]
+  },
+  {
+    "_id": "C-EXT43",
+    "nom": "Compétence Développement 43",
+    "domaine": "Développement",
+    "description": "Compétence spécialisée #43 rattachée au domaine Développement.",
+    "mots_cles": [
+      "développement",
+      "skill-43"
+    ]
+  },
+  {
+    "_id": "C-EXT44",
+    "nom": "Compétence Cloud & DevOps 44",
+    "domaine": "Cloud & DevOps",
+    "description": "Compétence spécialisée #44 rattachée au domaine Cloud & DevOps.",
+    "mots_cles": [
+      "cloud & devops",
+      "skill-44"
+    ]
+  },
+  {
+    "_id": "C-EXT45",
+    "nom": "Compétence BI & Analytics 45",
+    "domaine": "BI & Analytics",
+    "description": "Compétence spécialisée #45 rattachée au domaine BI & Analytics.",
+    "mots_cles": [
+      "bi & analytics",
+      "skill-45"
+    ]
+  },
+  {
+    "_id": "C-EXT46",
+    "nom": "Compétence Bases de Données 46",
+    "domaine": "Bases de Données",
+    "description": "Compétence spécialisée #46 rattachée au domaine Bases de Données.",
+    "mots_cles": [
+      "bases de données",
+      "skill-46"
+    ]
+  },
+  {
+    "_id": "C-EXT47",
+    "nom": "Compétence IA Avancée 47",
+    "domaine": "IA Avancée",
+    "description": "Compétence spécialisée #47 rattachée au domaine IA Avancée.",
+    "mots_cles": [
+      "ia avancée",
+      "skill-47"
+    ]
+  },
+  {
+    "_id": "C-EXT48",
+    "nom": "Compétence Data Science 48",
+    "domaine": "Data Science",
+    "description": "Compétence spécialisée #48 rattachée au domaine Data Science.",
+    "mots_cles": [
+      "data science",
+      "skill-48"
+    ]
+  },
+  {
+    "_id": "C-EXT49",
+    "nom": "Compétence Développement 49",
+    "domaine": "Développement",
+    "description": "Compétence spécialisée #49 rattachée au domaine Développement.",
+    "mots_cles": [
+      "développement",
+      "skill-49"
+    ]
+  },
+  {
+    "_id": "C-EXT50",
+    "nom": "Compétence Cloud & DevOps 50",
+    "domaine": "Cloud & DevOps",
+    "description": "Compétence spécialisée #50 rattachée au domaine Cloud & DevOps.",
+    "mots_cles": [
+      "cloud & devops",
+      "skill-50"
+    ]
+  },
+  {
+    "_id": "C-EXT51",
+    "nom": "Compétence BI & Analytics 51",
+    "domaine": "BI & Analytics",
+    "description": "Compétence spécialisée #51 rattachée au domaine BI & Analytics.",
+    "mots_cles": [
+      "bi & analytics",
+      "skill-51"
+    ]
+  },
+  {
+    "_id": "C-EXT52",
+    "nom": "Compétence Bases de Données 52",
+    "domaine": "Bases de Données",
+    "description": "Compétence spécialisée #52 rattachée au domaine Bases de Données.",
+    "mots_cles": [
+      "bases de données",
+      "skill-52"
+    ]
+  },
+  {
+    "_id": "C-EXT53",
+    "nom": "Compétence IA Avancée 53",
+    "domaine": "IA Avancée",
+    "description": "Compétence spécialisée #53 rattachée au domaine IA Avancée.",
+    "mots_cles": [
+      "ia avancée",
+      "skill-53"
+    ]
+  },
+  {
+    "_id": "C-EXT54",
+    "nom": "Compétence Data Science 54",
+    "domaine": "Data Science",
+    "description": "Compétence spécialisée #54 rattachée au domaine Data Science.",
+    "mots_cles": [
+      "data science",
+      "skill-54"
+    ]
+  },
+  {
+    "_id": "C-EXT55",
+    "nom": "Compétence Développement 55",
+    "domaine": "Développement",
+    "description": "Compétence spécialisée #55 rattachée au domaine Développement.",
+    "mots_cles": [
+      "développement",
+      "skill-55"
+    ]
+  },
+  {
+    "_id": "C-EXT56",
+    "nom": "Compétence Cloud & DevOps 56",
+    "domaine": "Cloud & DevOps",
+    "description": "Compétence spécialisée #56 rattachée au domaine Cloud & DevOps.",
+    "mots_cles": [
+      "cloud & devops",
+      "skill-56"
+    ]
+  },
+  {
+    "_id": "C-EXT57",
+    "nom": "Compétence BI & Analytics 57",
+    "domaine": "BI & Analytics",
+    "description": "Compétence spécialisée #57 rattachée au domaine BI & Analytics.",
+    "mots_cles": [
+      "bi & analytics",
+      "skill-57"
+    ]
+  },
+  {
+    "_id": "C-EXT58",
+    "nom": "Compétence Bases de Données 58",
+    "domaine": "Bases de Données",
+    "description": "Compétence spécialisée #58 rattachée au domaine Bases de Données.",
+    "mots_cles": [
+      "bases de données",
+      "skill-58"
+    ]
+  },
+  {
+    "_id": "C-EXT59",
+    "nom": "Compétence IA Avancée 59",
+    "domaine": "IA Avancée",
+    "description": "Compétence spécialisée #59 rattachée au domaine IA Avancée.",
+    "mots_cles": [
+      "ia avancée",
+      "skill-59"
+    ]
+  },
+  {
+    "_id": "C-EXT60",
+    "nom": "Compétence Data Science 60",
+    "domaine": "Data Science",
+    "description": "Compétence spécialisée #60 rattachée au domaine Data Science.",
+    "mots_cles": [
+      "data science",
+      "skill-60"
+    ]
+  }
+]

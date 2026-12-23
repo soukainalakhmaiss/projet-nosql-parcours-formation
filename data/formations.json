@@ -8,20 +8,28 @@
     "niveau": 1,
     "requiert": [],
     "enseigne": [
-      { "competence": "C-PYTHON", "niveau": 2 }
-    ]
+      {
+        "competence": "C-PYTHON",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Data Science"
   },
   {
     "_id": "F-SQL01",
     "titre": "SQL et Bases de données relationnelles",
-    "description": "Requêtes SQL, jointures et modélisation.",
+    "description": "Requêtes SQL, jointures et modélisation relationnelle.",
     "duree_h": 15,
     "cout": 120,
     "niveau": 1,
     "requiert": [],
     "enseigne": [
-      { "competence": "C-SQL", "niveau": 2 }
-    ]
+      {
+        "competence": "C-SQL",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Bases de Données"
   },
   {
     "_id": "F-STAT01",
@@ -32,8 +40,92 @@
     "niveau": 1,
     "requiert": [],
     "enseigne": [
-      { "competence": "C-STATS", "niveau": 2 }
-    ]
+      {
+        "competence": "C-STATS",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Data Science"
+  },
+  {
+    "_id": "F-MATH01",
+    "titre": "Algèbre linéaire et calcul différentiel",
+    "description": "Matrices, vecteurs et dérivées pour l'IA.",
+    "duree_h": 20,
+    "cout": 160,
+    "niveau": 1,
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-MATH",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Data Science"
+  },
+  {
+    "_id": "F-GIT01",
+    "titre": "Git et GitHub collaboratif",
+    "description": "Branches, pull requests et résolution de conflits.",
+    "duree_h": 10,
+    "cout": 80,
+    "niveau": 1,
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-GIT",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Développement"
+  },
+  {
+    "_id": "F-LIN01",
+    "titre": "Administration Linux de base",
+    "description": "Ligne de commande, permissions et scripts Bash.",
+    "duree_h": 15,
+    "cout": 120,
+    "niveau": 1,
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-LINUX",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Cloud & DevOps"
+  },
+  {
+    "_id": "F-XLS01",
+    "titre": "Excel avancé pour l'analyse",
+    "description": "Tableaux croisés dynamiques et formules complexes.",
+    "duree_h": 12,
+    "cout": 100,
+    "niveau": 1,
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 2
+      }
+    ],
+    "domaine": "BI & Analytics"
+  },
+  {
+    "_id": "F-NOSQL01",
+    "titre": "Introduction aux bases NoSQL",
+    "description": "Modèles document et graphe avec MongoDB et Neo4j.",
+    "duree_h": 20,
+    "cout": 180,
+    "niveau": 1,
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-NOSQL",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Bases de Données"
   },
   {
     "_id": "F-ML01",
@@ -43,24 +135,5085 @@
     "cout": 300,
     "niveau": 2,
     "requiert": [
-      { "competence": "C-PYTHON", "niveau_min": 2 }
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 2
+      }
     ],
     "enseigne": [
-      { "competence": "C-ML", "niveau": 2 }
-    ]
+      {
+        "competence": "C-ML",
+        "niveau": 2
+      }
+    ],
+    "domaine": "IA Avancée"
+  },
+  {
+    "_id": "F-ML02",
+    "titre": "Machine Learning avancé",
+    "description": "Ensembles, optimisation d'hyperparamètres et validation.",
+    "duree_h": 28,
+    "cout": 320,
+    "niveau": 3,
+    "requiert": [
+      {
+        "competence": "C-ML",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-STATS",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-ML",
+        "niveau": 3
+      }
+    ],
+    "domaine": "IA Avancée"
   },
   {
     "_id": "F-VIZ01",
     "titre": "Data Visualisation et BI",
-    "description": "Création de tableaux de bord et storytelling de données.",
+    "description": "Tableaux de bord et storytelling de données.",
     "duree_h": 18,
     "cout": 180,
     "niveau": 2,
     "requiert": [
-      { "competence": "C-SQL", "niveau_min": 2 }
+      {
+        "competence": "C-SQL",
+        "niveau_min": 2
+      }
     ],
     "enseigne": [
-      { "competence": "C-DATAVIZ", "niveau": 2 }
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 2
+      }
+    ],
+    "domaine": "BI & Analytics"
+  },
+  {
+    "_id": "F-PBI01",
+    "titre": "Power BI opérationnel",
+    "description": "DAX, modélisation en étoile et rapports interactifs.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-EXCEL",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-SQL",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 2
+      }
+    ],
+    "domaine": "BI & Analytics"
+  },
+  {
+    "_id": "F-DL01",
+    "titre": "Deep Learning avec PyTorch",
+    "description": "Réseaux de neurones profonds et rétropropagation.",
+    "duree_h": 35,
+    "cout": 380,
+    "niveau": 3,
+    "requiert": [
+      {
+        "competence": "C-ML",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-MATH",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DL",
+        "niveau": 2
+      }
+    ],
+    "domaine": "IA Avancée"
+  },
+  {
+    "_id": "F-NLP01",
+    "titre": "Traitement du langage naturel (NLP)",
+    "description": "Transformers, embeddings et classification de texte.",
+    "duree_h": 30,
+    "cout": 350,
+    "niveau": 3,
+    "requiert": [
+      {
+        "competence": "C-DL",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-NLP",
+        "niveau": 2
+      }
+    ],
+    "domaine": "IA Avancée"
+  },
+  {
+    "_id": "F-DOC01",
+    "titre": "Conteneurisation avec Docker",
+    "description": "Images, conteneurs et Docker Compose.",
+    "duree_h": 16,
+    "cout": 170,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-LINUX",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DOCKER",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Cloud & DevOps"
+  },
+  {
+    "_id": "F-CLD01",
+    "titre": "Fondamentaux du Cloud",
+    "description": "Stockage, calcul et déploiement sur le cloud.",
+    "duree_h": 22,
+    "cout": 240,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-LINUX",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-CLOUD",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Cloud & DevOps"
+  },
+  {
+    "_id": "F-BIG01",
+    "titre": "Big Data et Spark",
+    "description": "Traitement distribué de grands volumes de données.",
+    "duree_h": 28,
+    "cout": 310,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-SQL",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Data Science"
+  },
+  {
+    "_id": "F-ETL01",
+    "titre": "Pipelines ETL et ingénierie des données",
+    "description": "Extraction, transformation et chargement automatisés.",
+    "duree_h": 24,
+    "cout": 260,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-SQL",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-ETL",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Bases de Données"
+  },
+  {
+    "_id": "F-API01",
+    "titre": "Développement d'API REST avec FastAPI",
+    "description": "Exposer des modèles et données via API.",
+    "duree_h": 18,
+    "cout": 190,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-API",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Développement"
+  },
+  {
+    "_id": "F-RCT01",
+    "titre": "Interfaces Web avec React",
+    "description": "Composants, hooks et consommation d'API.",
+    "duree_h": 25,
+    "cout": 230,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-GIT",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-REACT",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Développement"
+  },
+  {
+    "_id": "F-MLOPS01",
+    "titre": "MLOps et déploiement de modèles",
+    "description": "CI/CD, monitoring et mise en production de modèles IA.",
+    "duree_h": 26,
+    "cout": 340,
+    "niveau": 3,
+    "requiert": [
+      {
+        "competence": "C-ML",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-DOCKER",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-CLOUD",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-MLOPS",
+        "niveau": 2
+      }
+    ],
+    "domaine": "Cloud & DevOps"
+  },
+  {
+    "_id": "F-PY02",
+    "titre": "Python avancé pour la Data",
+    "description": "Pandas, NumPy et optimisation de code.",
+    "duree_h": 22,
+    "cout": 200,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-PYTHON",
+        "niveau": 3
+      }
+    ],
+    "domaine": "Data Science"
+  },
+  {
+    "_id": "F-SQL02",
+    "titre": "SQL analytique et optimisation",
+    "description": "Fonctions de fenêtrage et indexation.",
+    "duree_h": 18,
+    "cout": 180,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-SQL",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-SQL",
+        "niveau": 3
+      }
+    ],
+    "domaine": "Bases de Données"
+  },
+  {
+    "_id": "F-NOSQL02",
+    "titre": "Graphes avancés avec Neo4j",
+    "description": "Requêtes Cypher avancées et optimisation de parcours.",
+    "duree_h": 20,
+    "cout": 210,
+    "niveau": 2,
+    "requiert": [
+      {
+        "competence": "C-NOSQL",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-NOSQL",
+        "niveau": 3
+      }
+    ],
+    "domaine": "Bases de Données"
+  },
+  {
+    "_id": "F-VIZ02",
+    "titre": "Data Storytelling avancé",
+    "description": "Visualisations interactives et communication exécutive.",
+    "duree_h": 14,
+    "cout": 160,
+    "niveau": 3,
+    "requiert": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 3
+      }
+    ],
+    "domaine": "BI & Analytics"
+  },
+  {
+    "_id": "F-GEN001",
+    "titre": "Module Data Science #2 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 16,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT49",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN002",
+    "titre": "Module Data Science #3 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 12,
+    "cout": 350,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT48",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN003",
+    "titre": "Module Bases de Données #4 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 12,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT38",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT58",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN004",
+    "titre": "Module Développement #5 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 16,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-REACT",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN005",
+    "titre": "Module Bases de Données #6 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 16,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT47",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-SQL",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN006",
+    "titre": "Module Data Science #7 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 36,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT50",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-MATH",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN007",
+    "titre": "Module Data Science #8 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 12,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-REACT",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-MATH",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN008",
+    "titre": "Module IA Avancée #9 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 36,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT56",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT24",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-NLP",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN009",
+    "titre": "Module Data Science #10 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-DL",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT37",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN010",
+    "titre": "Module BI & Analytics #11 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT44",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN011",
+    "titre": "Module Cloud & DevOps #12 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN012",
+    "titre": "Module Data Science #13 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 36,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-GIT",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT24",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT30",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN013",
+    "titre": "Module Data Science #14 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 30,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT39",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT60",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN014",
+    "titre": "Module Développement #15 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 24,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-GIT",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN015",
+    "titre": "Module Data Science #16 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 12,
+    "cout": 150,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT44",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT60",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN016",
+    "titre": "Module Bases de Données #17 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Bases de Données.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Bases de Données",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT52",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN017",
+    "titre": "Module BI & Analytics #18 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT60",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN018",
+    "titre": "Module Cloud & DevOps #19 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Cloud & DevOps.",
+    "duree_h": 36,
+    "cout": 280,
+    "niveau": 2,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-DOCKER",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-POWERBI",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT26",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN019",
+    "titre": "Module BI & Analytics #20 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT59",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT39",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN020",
+    "titre": "Module Cloud & DevOps #21 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 12,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT50",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT32",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN021",
+    "titre": "Module Développement #22 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Développement.",
+    "duree_h": 30,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT40",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-DATAVIZ",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-GIT",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN022",
+    "titre": "Module BI & Analytics #23 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 36,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT45",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN023",
+    "titre": "Module Cloud & DevOps #24 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Cloud & DevOps.",
+    "duree_h": 24,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-ETL",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT50",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN024",
+    "titre": "Module BI & Analytics #25 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 36,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT33",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT49",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT57",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN025",
+    "titre": "Module BI & Analytics #26 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-DOCKER",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT33",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN026",
+    "titre": "Module IA Avancée #27 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 24,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT39",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT59",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN027",
+    "titre": "Module Data Science #28 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 20,
+    "cout": 180,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT60",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN028",
+    "titre": "Module IA Avancée #29 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en IA Avancée.",
+    "duree_h": 16,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "IA Avancée",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-ML",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN029",
+    "titre": "Module IA Avancée #30 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en IA Avancée.",
+    "duree_h": 36,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "IA Avancée",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-DL",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN030",
+    "titre": "Module Développement #31 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT49",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN031",
+    "titre": "Module Développement #32 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 24,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT43",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN032",
+    "titre": "Module BI & Analytics #33 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 30,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN033",
+    "titre": "Module Développement #34 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Développement.",
+    "duree_h": 24,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT47",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-REACT",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN034",
+    "titre": "Module Data Science #35 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 16,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT59",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT35",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT24",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN035",
+    "titre": "Module Bases de Données #36 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Bases de Données.",
+    "duree_h": 12,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "Bases de Données",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT22",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN036",
+    "titre": "Module Bases de Données #37 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 36,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-NOSQL",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN037",
+    "titre": "Module Bases de Données #38 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Bases de Données.",
+    "duree_h": 12,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Bases de Données",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-NOSQL",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN038",
+    "titre": "Module BI & Analytics #39 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 280,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-ETL",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN039",
+    "titre": "Module IA Avancée #40 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en IA Avancée.",
+    "duree_h": 30,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "IA Avancée",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT47",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN040",
+    "titre": "Module BI & Analytics #41 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 12,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT53",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT28",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN041",
+    "titre": "Module IA Avancée #42 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT28",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT31",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT23",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN042",
+    "titre": "Module Bases de Données #43 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 16,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXCEL",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT22",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN043",
+    "titre": "Module Cloud & DevOps #44 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Cloud & DevOps.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-API",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-ETL",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-CLOUD",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN044",
+    "titre": "Module IA Avancée #45 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 12,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT43",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-NLP",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN045",
+    "titre": "Module BI & Analytics #46 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 24,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT27",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN046",
+    "titre": "Module Cloud & DevOps #47 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 24,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN047",
+    "titre": "Module Développement #48 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT25",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN048",
+    "titre": "Module Data Science #49 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 16,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-ETL",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT28",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT60",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN049",
+    "titre": "Module IA Avancée #50 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en IA Avancée.",
+    "duree_h": 30,
+    "cout": 350,
+    "niveau": 1,
+    "domaine": "IA Avancée",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-ML",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN050",
+    "titre": "Module IA Avancée #51 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 12,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT39",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-ML",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN051",
+    "titre": "Module Développement #52 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 16,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT55",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN052",
+    "titre": "Module BI & Analytics #53 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT27",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN053",
+    "titre": "Module BI & Analytics #54 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 24,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT41",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT39",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN054",
+    "titre": "Module Développement #55 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Développement.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-POWERBI",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-REACT",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT37",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN055",
+    "titre": "Module Développement #56 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 36,
+    "cout": 180,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT43",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN056",
+    "titre": "Module BI & Analytics #57 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 30,
+    "cout": 280,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT21",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN057",
+    "titre": "Module BI & Analytics #58 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN058",
+    "titre": "Module BI & Analytics #59 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT24",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN059",
+    "titre": "Module Développement #60 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Développement.",
+    "duree_h": 36,
+    "cout": 280,
+    "niveau": 2,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT55",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT36",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-GIT",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN060",
+    "titre": "Module Data Science #61 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 20,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT57",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT60",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN061",
+    "titre": "Module Data Science #62 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT48",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN062",
+    "titre": "Module Bases de Données #63 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Bases de Données.",
+    "duree_h": 16,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT47",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-ETL",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN063",
+    "titre": "Module Développement #64 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Développement.",
+    "duree_h": 12,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT33",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT32",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT55",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN064",
+    "titre": "Module Data Science #65 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 36,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-STATS",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT54",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN065",
+    "titre": "Module Data Science #66 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 24,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT48",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN066",
+    "titre": "Module Bases de Données #67 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 36,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT28",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN067",
+    "titre": "Module Data Science #68 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 16,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT39",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT37",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-STATS",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN068",
+    "titre": "Module Data Science #69 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 16,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT59",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT24",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN069",
+    "titre": "Module Développement #70 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 12,
+    "cout": 180,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT43",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN070",
+    "titre": "Module BI & Analytics #71 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT40",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT48",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT57",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN071",
+    "titre": "Module Bases de Données #72 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Bases de Données.",
+    "duree_h": 24,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT49",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-SQL",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN072",
+    "titre": "Module Bases de Données #73 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 36,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-MATH",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT52",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN073",
+    "titre": "Module Cloud & DevOps #74 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Cloud & DevOps.",
+    "duree_h": 16,
+    "cout": 150,
+    "niveau": 2,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT55",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN074",
+    "titre": "Module IA Avancée #75 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 12,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT54",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT52",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT23",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN075",
+    "titre": "Module Cloud & DevOps #76 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 20,
+    "cout": 180,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT26",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN076",
+    "titre": "Module Cloud & DevOps #77 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 20,
+    "cout": 180,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT50",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN077",
+    "titre": "Module BI & Analytics #78 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 12,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT45",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT55",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT33",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN078",
+    "titre": "Module Cloud & DevOps #79 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 20,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT38",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN079",
+    "titre": "Module BI & Analytics #80 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 24,
+    "cout": 180,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT39",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN080",
+    "titre": "Module BI & Analytics #81 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT28",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT39",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT51",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN081",
+    "titre": "Module Data Science #82 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 24,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT35",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-STATS",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN082",
+    "titre": "Module IA Avancée #83 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 30,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT40",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT21",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT59",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN083",
+    "titre": "Module BI & Analytics #84 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT26",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT46",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT27",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN084",
+    "titre": "Module Développement #85 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Développement.",
+    "duree_h": 24,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT41",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT25",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN085",
+    "titre": "Module Cloud & DevOps #86 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 20,
+    "cout": 150,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-MLOPS",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN086",
+    "titre": "Module BI & Analytics #87 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 30,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT30",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT29",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT51",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN087",
+    "titre": "Module Développement #88 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Développement.",
+    "duree_h": 12,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-MLOPS",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-GIT",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN088",
+    "titre": "Module Cloud & DevOps #89 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 16,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT53",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-MLOPS",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN089",
+    "titre": "Module BI & Analytics #90 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 24,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN090",
+    "titre": "Module Data Science #91 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 24,
+    "cout": 350,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT30",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN091",
+    "titre": "Module Développement #92 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Développement.",
+    "duree_h": 36,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT33",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT27",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-API",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN092",
+    "titre": "Module Bases de Données #93 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Bases de Données.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Bases de Données",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT58",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN093",
+    "titre": "Module Cloud & DevOps #94 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 36,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-LINUX",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN094",
+    "titre": "Module IA Avancée #95 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 24,
+    "cout": 150,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT60",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-ML",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN095",
+    "titre": "Module Développement #96 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Développement.",
+    "duree_h": 30,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT50",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT59",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT43",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN096",
+    "titre": "Module Data Science #97 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 24,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT48",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN097",
+    "titre": "Module Développement #98 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Développement.",
+    "duree_h": 30,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT55",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT49",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN098",
+    "titre": "Module BI & Analytics #99 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT30",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-DATAVIZ",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN099",
+    "titre": "Module Bases de Données #100 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Bases de Données.",
+    "duree_h": 16,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-CLOUD",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT58",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN100",
+    "titre": "Module Cloud & DevOps #101 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 24,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DOCKER",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN101",
+    "titre": "Module Data Science #102 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 30,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-ML",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-REACT",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT30",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN102",
+    "titre": "Module Développement #103 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 30,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT55",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN103",
+    "titre": "Module Data Science #104 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 30,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT21",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT50",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-PYTHON",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN104",
+    "titre": "Module IA Avancée #105 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT32",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT35",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN105",
+    "titre": "Module Bases de Données #106 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Bases de Données.",
+    "duree_h": 24,
+    "cout": 150,
+    "niveau": 2,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT23",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT44",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-SQL",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN106",
+    "titre": "Module IA Avancée #107 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 30,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT60",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT35",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN107",
+    "titre": "Module Bases de Données #108 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 16,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT43",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-SQL",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN108",
+    "titre": "Module IA Avancée #109 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en IA Avancée.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "IA Avancée",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-ML",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN109",
+    "titre": "Module Développement #110 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Développement.",
+    "duree_h": 24,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT22",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT23",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-REACT",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN110",
+    "titre": "Module Développement #111 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 12,
+    "cout": 350,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT31",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN111",
+    "titre": "Module IA Avancée #112 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 12,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXCEL",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT43",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-ML",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN112",
+    "titre": "Module Data Science #113 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 12,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT54",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN113",
+    "titre": "Module BI & Analytics #114 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN114",
+    "titre": "Module Data Science #115 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 20,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT31",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN115",
+    "titre": "Module BI & Analytics #116 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT51",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT39",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN116",
+    "titre": "Module Bases de Données #117 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 36,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT38",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT45",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-SQL",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN117",
+    "titre": "Module Cloud & DevOps #118 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 36,
+    "cout": 350,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT38",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN118",
+    "titre": "Module IA Avancée #119 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en IA Avancée.",
+    "duree_h": 36,
+    "cout": 180,
+    "niveau": 1,
+    "domaine": "IA Avancée",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-NLP",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN119",
+    "titre": "Module BI & Analytics #120 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT52",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT39",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN120",
+    "titre": "Module Développement #121 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Développement.",
+    "duree_h": 24,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT33",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT43",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN121",
+    "titre": "Module Bases de Données #122 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Bases de Données.",
+    "duree_h": 20,
+    "cout": 350,
+    "niveau": 1,
+    "domaine": "Bases de Données",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT28",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN122",
+    "titre": "Module Bases de Données #123 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Bases de Données.",
+    "duree_h": 36,
+    "cout": 280,
+    "niveau": 2,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT28",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT46",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN123",
+    "titre": "Module Data Science #124 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 16,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT31",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT29",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-MATH",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN124",
+    "titre": "Module BI & Analytics #125 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXCEL",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT49",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT57",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN125",
+    "titre": "Module Développement #126 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Développement.",
+    "duree_h": 20,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-LINUX",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT32",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT55",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN126",
+    "titre": "Module BI & Analytics #127 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT36",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT57",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN127",
+    "titre": "Module Cloud & DevOps #128 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Cloud & DevOps.",
+    "duree_h": 36,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT46",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT32",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN128",
+    "titre": "Module IA Avancée #129 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 16,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-DL",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT29",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN129",
+    "titre": "Module BI & Analytics #130 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 30,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT44",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT39",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN130",
+    "titre": "Module Bases de Données #131 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Bases de Données.",
+    "duree_h": 20,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT23",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT46",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT28",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN131",
+    "titre": "Module Data Science #132 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 36,
+    "cout": 150,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN132",
+    "titre": "Module Data Science #133 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 36,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-REACT",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN133",
+    "titre": "Module IA Avancée #134 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 16,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-NLP",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT55",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT47",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN134",
+    "titre": "Module Cloud & DevOps #135 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 12,
+    "cout": 350,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-MLOPS",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN135",
+    "titre": "Module Cloud & DevOps #136 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 36,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-STATS",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-ML",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-CLOUD",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN136",
+    "titre": "Module Cloud & DevOps #137 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 12,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN137",
+    "titre": "Module Développement #138 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Développement.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT29",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT22",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT31",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN138",
+    "titre": "Module IA Avancée #139 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en IA Avancée.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "IA Avancée",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT53",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN139",
+    "titre": "Module BI & Analytics #140 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 30,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-GIT",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN140",
+    "titre": "Module BI & Analytics #141 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 12,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN141",
+    "titre": "Module BI & Analytics #142 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 24,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT51",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT39",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN142",
+    "titre": "Module Cloud & DevOps #143 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Cloud & DevOps.",
+    "duree_h": 16,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-MLOPS",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT37",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN143",
+    "titre": "Module BI & Analytics #144 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 36,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN144",
+    "titre": "Module BI & Analytics #145 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN145",
+    "titre": "Module Développement #146 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-GIT",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN146",
+    "titre": "Module BI & Analytics #147 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 36,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-ETL",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-STATS",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT45",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN147",
+    "titre": "Module Cloud & DevOps #148 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 36,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT44",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN148",
+    "titre": "Module Bases de Données #149 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT28",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT52",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN149",
+    "titre": "Module Cloud & DevOps #150 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 16,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT54",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-GIT",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DOCKER",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN150",
+    "titre": "Module Data Science #151 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 36,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT29",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-BIGDATA",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT48",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN151",
+    "titre": "Module BI & Analytics #152 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 36,
+    "cout": 180,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT29",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-DL",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT33",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN152",
+    "titre": "Module BI & Analytics #153 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 36,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-DL",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN153",
+    "titre": "Module Bases de Données #154 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 30,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT38",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-ML",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-SQL",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN154",
+    "titre": "Module IA Avancée #155 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-LINUX",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT38",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT59",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN155",
+    "titre": "Module BI & Analytics #156 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT21",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT44",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT27",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN156",
+    "titre": "Module Cloud & DevOps #157 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 12,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT44",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT26",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT32",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN157",
+    "titre": "Module BI & Analytics #158 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 30,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT51",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT21",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN158",
+    "titre": "Module Cloud & DevOps #159 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 30,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT27",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-ML",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN159",
+    "titre": "Module IA Avancée #160 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-REACT",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT29",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN160",
+    "titre": "Module IA Avancée #161 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 20,
+    "cout": 280,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-SQL",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT29",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN161",
+    "titre": "Module Data Science #162 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 24,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT36",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN162",
+    "titre": "Module Data Science #163 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT54",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN163",
+    "titre": "Module Data Science #164 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 16,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT42",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN164",
+    "titre": "Module Bases de Données #165 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 16,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT28",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT55",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-ETL",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN165",
+    "titre": "Module Cloud & DevOps #166 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-REACT",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT60",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DOCKER",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN166",
+    "titre": "Module Data Science #167 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 30,
+    "cout": 280,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT53",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-PYTHON",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT60",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN167",
+    "titre": "Module Cloud & DevOps #168 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 20,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT29",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT32",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN168",
+    "titre": "Module Développement #169 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Développement.",
+    "duree_h": 30,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT30",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT21",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT49",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN169",
+    "titre": "Module Développement #170 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 24,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT55",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN170",
+    "titre": "Module Data Science #171 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 36,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT46",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT60",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT48",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN171",
+    "titre": "Module Cloud & DevOps #172 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 12,
+    "cout": 150,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT32",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN172",
+    "titre": "Module Cloud & DevOps #173 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 30,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT57",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-NLP",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT38",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN173",
+    "titre": "Module IA Avancée #174 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en IA Avancée.",
+    "duree_h": 16,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "IA Avancée",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT47",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN174",
+    "titre": "Module Cloud & DevOps #175 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 20,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT32",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DOCKER",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN175",
+    "titre": "Module Cloud & DevOps #176 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 36,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT56",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT26",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN176",
+    "titre": "Module BI & Analytics #177 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT57",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT36",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT21",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN177",
+    "titre": "Module IA Avancée #178 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 12,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-NOSQL",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT48",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT59",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN178",
+    "titre": "Module Cloud & DevOps #179 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 36,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT29",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN179",
+    "titre": "Module Data Science #180 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 20,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-STATS",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN180",
+    "titre": "Module IA Avancée #181 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 30,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT29",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-DOCKER",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT23",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN181",
+    "titre": "Module Développement #182 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 16,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-GIT",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN182",
+    "titre": "Module Cloud & DevOps #183 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT40",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT44",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN183",
+    "titre": "Module Data Science #184 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 36,
+    "cout": 180,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT30",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN184",
+    "titre": "Module BI & Analytics #185 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT59",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN185",
+    "titre": "Module Développement #186 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Développement.",
+    "duree_h": 30,
+    "cout": 180,
+    "niveau": 3,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT30",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-GIT",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN186",
+    "titre": "Module Bases de Données #187 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 24,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT31",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT56",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT28",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN187",
+    "titre": "Module BI & Analytics #188 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 24,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN188",
+    "titre": "Module Développement #189 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Développement.",
+    "duree_h": 20,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT46",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-ETL",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT37",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN189",
+    "titre": "Module Cloud & DevOps #190 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 20,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT60",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN190",
+    "titre": "Module Bases de Données #191 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 36,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-NOSQL",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT41",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT52",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN191",
+    "titre": "Module Cloud & DevOps #192 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 36,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT41",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT44",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN192",
+    "titre": "Module Cloud & DevOps #193 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Cloud & DevOps.",
+    "duree_h": 24,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Cloud & DevOps",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-MLOPS",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN193",
+    "titre": "Module Data Science #194 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 20,
+    "cout": 350,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-DL",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT24",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN194",
+    "titre": "Module Cloud & DevOps #195 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Cloud & DevOps.",
+    "duree_h": 30,
+    "cout": 280,
+    "niveau": 2,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-CLOUD",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-LINUX",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN195",
+    "titre": "Module Data Science #196 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 20,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-POWERBI",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT54",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN196",
+    "titre": "Module Bases de Données #197 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Bases de Données.",
+    "duree_h": 16,
+    "cout": 150,
+    "niveau": 2,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT30",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT52",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN197",
+    "titre": "Module IA Avancée #198 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en IA Avancée.",
+    "duree_h": 24,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT56",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT53",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT47",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN198",
+    "titre": "Module IA Avancée #199 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 36,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT30",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT35",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN199",
+    "titre": "Module BI & Analytics #200 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 36,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT54",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT42",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN200",
+    "titre": "Module Bases de Données #201 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Bases de Données.",
+    "duree_h": 36,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT60",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT41",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-SQL",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN201",
+    "titre": "Module Cloud & DevOps #202 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-CLOUD",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-MLOPS",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN202",
+    "titre": "Module IA Avancée #203 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en IA Avancée.",
+    "duree_h": 16,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "IA Avancée",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-NLP",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN203",
+    "titre": "Module Développement #204 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 24,
+    "cout": 180,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT25",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN204",
+    "titre": "Module Data Science #205 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 36,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT38",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT49",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT48",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN205",
+    "titre": "Module Bases de Données #206 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Bases de Données.",
+    "duree_h": 24,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-MATH",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-STATS",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT40",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN206",
+    "titre": "Module Développement #207 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 20,
+    "cout": 120,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT55",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN207",
+    "titre": "Module Data Science #208 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Data Science.",
+    "duree_h": 12,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-ML",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT27",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT24",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN208",
+    "titre": "Module Développement #209 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Développement.",
+    "duree_h": 16,
+    "cout": 350,
+    "niveau": 1,
+    "domaine": "Développement",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT43",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN209",
+    "titre": "Module BI & Analytics #210 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-ML",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT39",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN210",
+    "titre": "Module Développement #211 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Développement.",
+    "duree_h": 30,
+    "cout": 150,
+    "niveau": 3,
+    "domaine": "Développement",
+    "requiert": [
+      {
+        "competence": "C-EXT55",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-REACT",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN211",
+    "titre": "Module Bases de Données #212 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Bases de Données.",
+    "duree_h": 16,
+    "cout": 280,
+    "niveau": 1,
+    "domaine": "Bases de Données",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT22",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN212",
+    "titre": "Module Data Science #213 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Data Science.",
+    "duree_h": 16,
+    "cout": 150,
+    "niveau": 1,
+    "domaine": "Data Science",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-MATH",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN213",
+    "titre": "Module BI & Analytics #214 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 16,
+    "cout": 120,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-POWERBI",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN214",
+    "titre": "Module BI & Analytics #215 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 12,
+    "cout": 150,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT38",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT51",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN215",
+    "titre": "Module IA Avancée #216 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 30,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT49",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-ML",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN216",
+    "titre": "Module BI & Analytics #217 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en BI & Analytics.",
+    "duree_h": 24,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT30",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT51",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN217",
+    "titre": "Module Bases de Données #218 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en Bases de Données.",
+    "duree_h": 12,
+    "cout": 350,
+    "niveau": 1,
+    "domaine": "Bases de Données",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT40",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN218",
+    "titre": "Module Bases de Données #219 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Bases de Données.",
+    "duree_h": 24,
+    "cout": 220,
+    "niveau": 3,
+    "domaine": "Bases de Données",
+    "requiert": [
+      {
+        "competence": "C-EXT30",
+        "niveau_min": 1
+      },
+      {
+        "competence": "C-EXT43",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT34",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN219",
+    "titre": "Module Cloud & DevOps #220 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Cloud & DevOps.",
+    "duree_h": 12,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT32",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT44",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN220",
+    "titre": "Module BI & Analytics #221 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 280,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-DATAVIZ",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT39",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN221",
+    "titre": "Module Cloud & DevOps #222 (Niveau 3)",
+    "description": "Formation pratique de niveau 3 en Cloud & DevOps.",
+    "duree_h": 30,
+    "cout": 280,
+    "niveau": 3,
+    "domaine": "Cloud & DevOps",
+    "requiert": [
+      {
+        "competence": "C-EXT25",
+        "niveau_min": 2
+      },
+      {
+        "competence": "C-EXT40",
+        "niveau_min": 2
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT38",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN222",
+    "titre": "Module IA Avancée #223 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en IA Avancée.",
+    "duree_h": 24,
+    "cout": 220,
+    "niveau": 2,
+    "domaine": "IA Avancée",
+    "requiert": [
+      {
+        "competence": "C-EXT56",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-NLP",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN223",
+    "titre": "Module BI & Analytics #224 (Niveau 1)",
+    "description": "Formation pratique de niveau 1 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 220,
+    "niveau": 1,
+    "domaine": "BI & Analytics",
+    "requiert": [],
+    "enseigne": [
+      {
+        "competence": "C-EXT27",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN224",
+    "titre": "Module BI & Analytics #225 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en BI & Analytics.",
+    "duree_h": 20,
+    "cout": 350,
+    "niveau": 2,
+    "domaine": "BI & Analytics",
+    "requiert": [
+      {
+        "competence": "C-EXT21",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT27",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "_id": "F-GEN225",
+    "titre": "Module Data Science #226 (Niveau 2)",
+    "description": "Formation pratique de niveau 2 en Data Science.",
+    "duree_h": 12,
+    "cout": 120,
+    "niveau": 2,
+    "domaine": "Data Science",
+    "requiert": [
+      {
+        "competence": "C-EXT45",
+        "niveau_min": 1
+      }
+    ],
+    "enseigne": [
+      {
+        "competence": "C-EXT24",
+        "niveau": 2
+      }
     ]
   }
 ]

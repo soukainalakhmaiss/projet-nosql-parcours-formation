@@ -1,0 +1,1327 @@
+[
+  {
+    "_id": "M-DA",
+    "intitule": "Data Analyst",
+    "secteur": "BI & Analytics",
+    "description": "Profil métier Data Analyst (BI & Analytics).",
+    "competences_exigees": [
+      {
+        "competence": "C-SQL",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXCEL",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-POWERBI",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-STATS",
+        "niveau": 2,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-DS",
+    "intitule": "Data Scientist",
+    "secteur": "Data Science",
+    "description": "Profil métier Data Scientist (Data Science).",
+    "competences_exigees": [
+      {
+        "competence": "C-PYTHON",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-STATS",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-ML",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-DL",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-SQL",
+        "niveau": 2,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-DE",
+    "intitule": "Data Engineer",
+    "secteur": "Bases de Données",
+    "description": "Profil métier Data Engineer (Bases de Données).",
+    "competences_exigees": [
+      {
+        "competence": "C-PYTHON",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-SQL",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-ETL",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-BIGDATA",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-DOCKER",
+        "niveau": 2,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-MLE",
+    "intitule": "MLOps Engineer",
+    "secteur": "Cloud & DevOps",
+    "description": "Profil métier MLOps Engineer (Cloud & DevOps).",
+    "competences_exigees": [
+      {
+        "competence": "C-ML",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-DOCKER",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-CLOUD",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-MLOPS",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-LINUX",
+        "niveau": 2,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN05",
+    "intitule": "Spécialiste IA Avancée #5",
+    "secteur": "IA Avancée",
+    "description": "Métier spécialisé dans le secteur IA Avancée.",
+    "competences_exigees": [
+      {
+        "competence": "C-DL",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT28",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-NLP",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT48",
+        "niveau": 3,
+        "importance": 5
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN06",
+    "intitule": "Spécialiste Data Science #6",
+    "secteur": "Data Science",
+    "description": "Métier spécialisé dans le secteur Data Science.",
+    "competences_exigees": [
+      {
+        "competence": "C-ML",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-ETL",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT39",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-MLOPS",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT23",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-NLP",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN07",
+    "intitule": "Spécialiste Développement #7",
+    "secteur": "Développement",
+    "description": "Métier spécialisé dans le secteur Développement.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT60",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT43",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT54",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT45",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-MATH",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-SQL",
+        "niveau": 2,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN08",
+    "intitule": "Spécialiste Cloud & DevOps #8",
+    "secteur": "Cloud & DevOps",
+    "description": "Métier spécialisé dans le secteur Cloud & DevOps.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT48",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT34",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-REACT",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT25",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN09",
+    "intitule": "Spécialiste BI & Analytics #9",
+    "secteur": "BI & Analytics",
+    "description": "Métier spécialisé dans le secteur BI & Analytics.",
+    "competences_exigees": [
+      {
+        "competence": "C-DOCKER",
+        "niveau": 2,
+        "importance": 2
+      },
+      {
+        "competence": "C-GIT",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT49",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT40",
+        "niveau": 3,
+        "importance": 5
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN10",
+    "intitule": "Spécialiste Bases de Données #10",
+    "secteur": "Bases de Données",
+    "description": "Métier spécialisé dans le secteur Bases de Données.",
+    "competences_exigees": [
+      {
+        "competence": "C-REACT",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT49",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT33",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-BIGDATA",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT23",
+        "niveau": 2,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN11",
+    "intitule": "Spécialiste IA Avancée #11",
+    "secteur": "IA Avancée",
+    "description": "Métier spécialisé dans le secteur IA Avancée.",
+    "competences_exigees": [
+      {
+        "competence": "C-MLOPS",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-REACT",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT50",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-CLOUD",
+        "niveau": 3,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN12",
+    "intitule": "Spécialiste Data Science #12",
+    "secteur": "Data Science",
+    "description": "Métier spécialisé dans le secteur Data Science.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT25",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT35",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT46",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-NOSQL",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN13",
+    "intitule": "Spécialiste Développement #13",
+    "secteur": "Développement",
+    "description": "Métier spécialisé dans le secteur Développement.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT37",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT28",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT26",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT46",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT41",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN14",
+    "intitule": "Spécialiste Cloud & DevOps #14",
+    "secteur": "Cloud & DevOps",
+    "description": "Métier spécialisé dans le secteur Cloud & DevOps.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT55",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-NLP",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXCEL",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT28",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT38",
+        "niveau": 2,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN15",
+    "intitule": "Spécialiste BI & Analytics #15",
+    "secteur": "BI & Analytics",
+    "description": "Métier spécialisé dans le secteur BI & Analytics.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT33",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-API",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT58",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT50",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT23",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT56",
+        "niveau": 3,
+        "importance": 5
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN16",
+    "intitule": "Spécialiste Bases de Données #16",
+    "secteur": "Bases de Données",
+    "description": "Métier spécialisé dans le secteur Bases de Données.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT49",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT38",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT29",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT44",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT37",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT42",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN17",
+    "intitule": "Spécialiste IA Avancée #17",
+    "secteur": "IA Avancée",
+    "description": "Métier spécialisé dans le secteur IA Avancée.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT30",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT29",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-STATS",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-ML",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT24",
+        "niveau": 3,
+        "importance": 5
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN18",
+    "intitule": "Spécialiste Data Science #18",
+    "secteur": "Data Science",
+    "description": "Métier spécialisé dans le secteur Data Science.",
+    "competences_exigees": [
+      {
+        "competence": "C-DOCKER",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-ML",
+        "niveau": 2,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT29",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-NLP",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT52",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT54",
+        "niveau": 3,
+        "importance": 5
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN19",
+    "intitule": "Spécialiste Développement #19",
+    "secteur": "Développement",
+    "description": "Métier spécialisé dans le secteur Développement.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT50",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT22",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT44",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT39",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-ML",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN20",
+    "intitule": "Spécialiste Cloud & DevOps #20",
+    "secteur": "Cloud & DevOps",
+    "description": "Métier spécialisé dans le secteur Cloud & DevOps.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT43",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-DOCKER",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT23",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-MLOPS",
+        "niveau": 2,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT42",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT45",
+        "niveau": 2,
+        "importance": 4
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN21",
+    "intitule": "Spécialiste BI & Analytics #21",
+    "secteur": "BI & Analytics",
+    "description": "Métier spécialisé dans le secteur BI & Analytics.",
+    "competences_exigees": [
+      {
+        "competence": "C-LINUX",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-REACT",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT22",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT50",
+        "niveau": 2,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT32",
+        "niveau": 3,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN22",
+    "intitule": "Spécialiste Bases de Données #22",
+    "secteur": "Bases de Données",
+    "description": "Métier spécialisé dans le secteur Bases de Données.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT25",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-DOCKER",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-GIT",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-LINUX",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT54",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT45",
+        "niveau": 2,
+        "importance": 4
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN23",
+    "intitule": "Spécialiste IA Avancée #23",
+    "secteur": "IA Avancée",
+    "description": "Métier spécialisé dans le secteur IA Avancée.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT58",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT54",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-API",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT24",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT44",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN24",
+    "intitule": "Spécialiste Data Science #24",
+    "secteur": "Data Science",
+    "description": "Métier spécialisé dans le secteur Data Science.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT31",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT56",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT24",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT36",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-NLP",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT46",
+        "niveau": 3,
+        "importance": 4
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN25",
+    "intitule": "Spécialiste Développement #25",
+    "secteur": "Développement",
+    "description": "Métier spécialisé dans le secteur Développement.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT27",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-ML",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT26",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT33",
+        "niveau": 2,
+        "importance": 4
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN26",
+    "intitule": "Spécialiste Cloud & DevOps #26",
+    "secteur": "Cloud & DevOps",
+    "description": "Métier spécialisé dans le secteur Cloud & DevOps.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT54",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT46",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT42",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT22",
+        "niveau": 3,
+        "importance": 5
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN27",
+    "intitule": "Spécialiste BI & Analytics #27",
+    "secteur": "BI & Analytics",
+    "description": "Métier spécialisé dans le secteur BI & Analytics.",
+    "competences_exigees": [
+      {
+        "competence": "C-PYTHON",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT58",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-DL",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-SQL",
+        "niveau": 2,
+        "importance": 2
+      },
+      {
+        "competence": "C-POWERBI",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-REACT",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN28",
+    "intitule": "Spécialiste Bases de Données #28",
+    "secteur": "Bases de Données",
+    "description": "Métier spécialisé dans le secteur Bases de Données.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT54",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT58",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT32",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT39",
+        "niveau": 3,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN29",
+    "intitule": "Spécialiste IA Avancée #29",
+    "secteur": "IA Avancée",
+    "description": "Métier spécialisé dans le secteur IA Avancée.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT27",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-LINUX",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT43",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT58",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-DL",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT34",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN30",
+    "intitule": "Spécialiste Data Science #30",
+    "secteur": "Data Science",
+    "description": "Métier spécialisé dans le secteur Data Science.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXCEL",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT47",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT43",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT41",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-NLP",
+        "niveau": 2,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN31",
+    "intitule": "Spécialiste Développement #31",
+    "secteur": "Développement",
+    "description": "Métier spécialisé dans le secteur Développement.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT46",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT50",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT30",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-STATS",
+        "niveau": 3,
+        "importance": 5
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN32",
+    "intitule": "Spécialiste Cloud & DevOps #32",
+    "secteur": "Cloud & DevOps",
+    "description": "Métier spécialisé dans le secteur Cloud & DevOps.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT31",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-POWERBI",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-STATS",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT49",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT42",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-API",
+        "niveau": 3,
+        "importance": 4
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN33",
+    "intitule": "Spécialiste BI & Analytics #33",
+    "secteur": "BI & Analytics",
+    "description": "Métier spécialisé dans le secteur BI & Analytics.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT32",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT45",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT24",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT60",
+        "niveau": 3,
+        "importance": 4
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN34",
+    "intitule": "Spécialiste Bases de Données #34",
+    "secteur": "Bases de Données",
+    "description": "Métier spécialisé dans le secteur Bases de Données.",
+    "competences_exigees": [
+      {
+        "competence": "C-DL",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT21",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT43",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-ETL",
+        "niveau": 3,
+        "importance": 2
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN35",
+    "intitule": "Spécialiste IA Avancée #35",
+    "secteur": "IA Avancée",
+    "description": "Métier spécialisé dans le secteur IA Avancée.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT56",
+        "niveau": 2,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT59",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT23",
+        "niveau": 2,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT40",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT28",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-MATH",
+        "niveau": 2,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN36",
+    "intitule": "Spécialiste Data Science #36",
+    "secteur": "Data Science",
+    "description": "Métier spécialisé dans le secteur Data Science.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT24",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT60",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT25",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT37",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-STATS",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-EXT39",
+        "niveau": 3,
+        "importance": 3
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN37",
+    "intitule": "Spécialiste Développement #37",
+    "secteur": "Développement",
+    "description": "Métier spécialisé dans le secteur Développement.",
+    "competences_exigees": [
+      {
+        "competence": "C-SQL",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT48",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-LINUX",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT32",
+        "niveau": 3,
+        "importance": 5
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN38",
+    "intitule": "Spécialiste Cloud & DevOps #38",
+    "secteur": "Cloud & DevOps",
+    "description": "Métier spécialisé dans le secteur Cloud & DevOps.",
+    "competences_exigees": [
+      {
+        "competence": "C-BIGDATA",
+        "niveau": 3,
+        "importance": 3
+      },
+      {
+        "competence": "C-CLOUD",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT55",
+        "niveau": 3,
+        "importance": 4
+      },
+      {
+        "competence": "C-DATAVIZ",
+        "niveau": 2,
+        "importance": 4
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN39",
+    "intitule": "Spécialiste BI & Analytics #39",
+    "secteur": "BI & Analytics",
+    "description": "Métier spécialisé dans le secteur BI & Analytics.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT55",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-GIT",
+        "niveau": 2,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT46",
+        "niveau": 2,
+        "importance": 3
+      },
+      {
+        "competence": "C-EXT60",
+        "niveau": 2,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT45",
+        "niveau": 2,
+        "importance": 4
+      }
+    ]
+  },
+  {
+    "_id": "M-GEN40",
+    "intitule": "Spécialiste Bases de Données #40",
+    "secteur": "Bases de Données",
+    "description": "Métier spécialisé dans le secteur Bases de Données.",
+    "competences_exigees": [
+      {
+        "competence": "C-EXT37",
+        "niveau": 2,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT24",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT30",
+        "niveau": 3,
+        "importance": 5
+      },
+      {
+        "competence": "C-EXT52",
+        "niveau": 3,
+        "importance": 2
+      },
+      {
+        "competence": "C-EXT36",
+        "niveau": 2,
+        "importance": 4
+      },
+      {
+        "competence": "C-CLOUD",
+        "niveau": 2,
+        "importance": 5
+      }
+    ]
+  }
+]
